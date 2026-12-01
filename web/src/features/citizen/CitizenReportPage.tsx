@@ -214,6 +214,9 @@ function Success({ created, onNew }: { created: CreatedReport; onNew: () => void
           >
             {t('citizen.success.new')}
           </button>
+          <Link to={PATHS.sortingGuide} className="py-2 font-semibold text-brand-600 underline">
+            {t('guide.link')}
+          </Link>
           <Link to={PATHS.home} className="py-2 font-semibold text-brand-600 underline">
             {t('confirmation.home')}
           </Link>

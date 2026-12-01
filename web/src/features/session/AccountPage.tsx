@@ -96,7 +96,17 @@ export function AccountPage() {
         )}
       </dl>
 
-      {user.role === 'citizen' && <ImpactPanel />}
+      {user.role === 'citizen' && (
+        <>
+          <ImpactPanel />
+          <Link
+            to={PATHS.sortingGuide}
+            className="flex min-h-11 items-center justify-center rounded-xl border-2 border-line px-4 font-semibold text-brand-600"
+          >
+            {t('guide.link')}
+          </Link>
+        </>
+      )}
 
       {editable ? (
         <>

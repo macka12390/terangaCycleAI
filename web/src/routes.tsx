@@ -12,6 +12,7 @@ import { QrCodePage } from './features/citizen/QrCodePage.tsx'
 import { TrackingPage } from './features/citizen/TrackingPage.tsx'
 import { ConsentPage } from './features/consent/ConsentPage.tsx'
 import { HomePage } from './features/home/HomePage.tsx'
+import { SortingGuidePage } from './features/guide/SortingGuidePage.tsx'
 import { NotFoundPage } from './features/not-found/NotFoundPage.tsx'
 import { ReportEntry } from './features/report/ReportEntry.tsx'
 import { DemoLoginPage } from './features/session/DemoLoginPage.tsx'
@@ -51,6 +52,7 @@ export const routes: RouteObject[] = [
       { path: PATHS.consent, element: <ConsentPage /> },
       // Ancien parcours en trois écrans : remplacé par le formulaire en un écran.
       { path: '/signaler/*', element: <Navigate to={PATHS.citizenReport} replace /> },
+      { path: PATHS.sortingGuide, element: <SortingGuidePage /> },
       { path: PATHS.login, element: <LoginPage /> },
       { path: PATHS.account, element: <AccountPage /> },
       { path: PATHS.demo, element: <DemoLoginPage /> },

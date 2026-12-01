@@ -1,4 +1,5 @@
 import {
+  BookOpen,
   ArrowRight,
   BarChart3,
   Camera,
@@ -104,6 +105,14 @@ export function HomePage() {
             <Link to={PATHS.citizenQr} className="hidden min-h-11 items-center gap-2 rounded-xl px-3 font-semibold text-mint hover:bg-white/10 sm:flex">
               <QrCode aria-hidden="true" className="size-5" />
               {t('home.nav.qr')}
+            </Link>
+            <Link
+              to={PATHS.sortingGuide}
+              aria-label={t('guide.link')}
+              className="flex min-h-11 items-center gap-2 rounded-xl px-3 font-semibold text-mint hover:bg-white/10"
+            >
+              <BookOpen aria-hidden="true" className="size-5" />
+              <span className="hidden sm:inline">{t('guide.link')}</span>
             </Link>
             <Link to={PATHS.demo} className="flex min-h-11 items-center rounded-xl px-3 font-semibold text-mint hover:bg-white/10">
               {t('home.nav.demo')}

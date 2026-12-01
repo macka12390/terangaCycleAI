@@ -8,6 +8,8 @@ export const PATHS = {
   citizenReport: '/citizen/report',
   citizenQr: '/citizen/qr',
   citizenTracking: '/citizen/tracking/:id',
+  /** Guide de tri pour les ménages (public, sans IA). */
+  sortingGuide: '/guide-de-tri',
   /** Connexion par code SMS (comptes réels). */
   login: '/connexion',
   /** Mon compte : nom, SMS de suivi, déconnexion. */

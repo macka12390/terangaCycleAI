@@ -862,5 +862,92 @@
       "completed_one": "{{count}} dépôt",
       "completed_other": "{{count}} dépôts"
     }
+  },
+  "guide": {
+    "link": "Guide de tri",
+    "title": "Guide de tri",
+    "intro": "Pas besoin d'IA pour trier chez soi : chaque matière se reconnaît à l'œil. Voici dans quel bac la mettre.",
+    "condition": "Triez quand une collecte séparée existe dans votre quartier. Sinon, signaler les dépôts sauvages est déjà un geste utile.",
+    "yes": "On y met",
+    "no": "À éviter",
+    "tip": "Astuce",
+    "items": {
+      "plastic": {
+        "yes": [
+          "Bouteilles d'eau et de boisson",
+          "Bidons et flacons vides",
+          "Barquettes et emballages en plastique"
+        ],
+        "no": [
+          "Emballages encore pleins ou très sales",
+          "Objets en plastique collé à du métal"
+        ],
+        "tip": "Videz et aplatissez les bouteilles : elles prennent moins de place."
+      },
+      "paper": {
+        "yes": [
+          "Cartons d'emballage",
+          "Journaux, cahiers et papiers",
+          "Sacs en papier"
+        ],
+        "no": [
+          "Papiers gras ou mouillés",
+          "Mouchoirs et serviettes usagés"
+        ],
+        "tip": "Pliez les cartons et gardez-les au sec."
+      },
+      "glass": {
+        "yes": [
+          "Bouteilles en verre",
+          "Bocaux et pots en verre"
+        ],
+        "no": [
+          "Vaisselle et miroirs",
+          "Ampoules et verre de fenêtre"
+        ],
+        "tip": "Ne cassez pas le verre : entier, il se manipule sans danger."
+      },
+      "metal": {
+        "yes": [
+          "Canettes de boisson",
+          "Boîtes de conserve vides",
+          "Petites pièces de ferraille"
+        ],
+        "no": [
+          "Bouteilles de gaz",
+          "Objets coupants non protégés"
+        ],
+        "tip": "Videz et rincez les boîtes de conserve."
+      },
+      "organic": {
+        "yes": [
+          "Épluchures de fruits et légumes",
+          "Restes de repas",
+          "Feuilles et déchets de jardin"
+        ],
+        "no": [
+          "Sachets et emballages",
+          "Couches et litière"
+        ],
+        "tip": "Gardez-les à part : ils peuvent devenir du compost."
+      },
+      "electronic": {
+        "yes": [
+          "Téléphones, chargeurs et câbles",
+          "Petits appareils électriques",
+          "Ordinateurs et accessoires"
+        ],
+        "no": [
+          "Les jeter avec les ordures ménagères",
+          "Les démonter ou les brûler"
+        ],
+        "tip": "Gardez-les à part : ils partent vers une filière spécialisée."
+      }
+    },
+    "hazardous": {
+      "title": "Déchets dangereux",
+      "body": "Piles et batteries, médicaments, produits chimiques, déchets de soins : ne les mélangez jamais aux autres déchets. Gardez-les à part et demandez où les déposer."
+    },
+    "report": "Signaler un dépôt sauvage"
   }
 }

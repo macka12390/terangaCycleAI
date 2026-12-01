@@ -10,6 +10,7 @@ import { PATHS } from '../../paths.ts'
 import { DemoTag, ErrorMessage } from '../../ui/common.tsx'
 import { Logo } from '../../ui/Logo.tsx'
 import { displayPhone } from '../admin/accounts.ts'
+import { ImpactPanel } from '../impact/ImpactPanel.tsx'
 import { HOME } from './login.ts'
 import { clearSession, getToken, getUser, saveSession } from './session.ts'
 
@@ -94,6 +95,8 @@ export function AccountPage() {
           </div>
         )}
       </dl>
+
+      {user.role === 'citizen' && <ImpactPanel />}
 
       {editable ? (
         <>

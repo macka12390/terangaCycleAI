@@ -24,6 +24,8 @@ import type {
   OrganisationKind,
   Role,
   Zone,
+  CitizenImpact,
+  NeighbourhoodChallenge,
 } from './types.ts'
 
 // --- Configuration ------------------------------------------------------------------------
@@ -388,4 +390,14 @@ export async function setTariff(category: Category, pricePerKg: number, organisa
 
 export async function payLot(id: number): Promise<PaymentEntry> {
   return (await http.post(`/lots/${id}/pay`)).data.payment
+}
+
+// --- Gamification : points et badges (après validation), défi des quartiers ---------------
+
+export async function myImpact(): Promise<CitizenImpact> {
+  return (await http.get('/impact/me')).data.impact
+}
+
+export async function neighbourhoodChallenge(): Promise<NeighbourhoodChallenge> {
+  return (await http.get('/impact/challenge')).data.challenge
 }

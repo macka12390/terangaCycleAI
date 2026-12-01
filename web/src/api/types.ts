@@ -303,3 +303,33 @@ export interface PaymentProviderInfo {
   name: string
   simulated: boolean
 }
+
+// --- Gamification (points, badges, défi des quartiers) ---------------------------------------
+
+export interface ImpactBadge {
+  code: string
+  label: string
+  description: string
+  earned: boolean
+  progress: { current: number; target: number }
+}
+
+export interface CitizenImpact {
+  points: number
+  counters: { submitted: number; validated: number; completed: number }
+  badges: ImpactBadge[]
+  rules: { validated: number; completed: number }
+}
+
+export interface ChallengeRow {
+  rank: number
+  organisation_id: number
+  name: string
+  completed: number
+  validated: number
+}
+
+export interface NeighbourhoodChallenge {
+  days: number
+  ranking: ChallengeRow[]
+}

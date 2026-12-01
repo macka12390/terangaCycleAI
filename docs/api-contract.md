@@ -589,3 +589,8 @@ curl -s -X POST $API/missions/1/proof -H "Authorization: Bearer $COLL" -F photo=
 curl -s -X PATCH $API/proofs/1/verify -H "Authorization: Bearer $ADMIN" -H 'Content-Type: application/json' -d '{"decision":"verified"}'
 curl -s $API/dashboard/stats -H "Authorization: Bearer $ADMIN"
 ```
+
+## Gamification (points, badges, défi des quartiers)
+
+- `GET /api/impact/me` (connecté) → `{ impact: { points, counters: { submitted, validated, completed }, badges: [{ code, label, description, earned, progress: { current, target } }], rules: { validated: 10, completed: 20 } } }`. Les points ne viennent qu'après une décision humaine : 10 quand le signalement est validé, 20 de plus quand le dépôt est collecté et la preuve vérifiée. Envoyer un signalement ne rapporte rien (pas d'incitation aux faux signalements).
+- `GET /api/impact/challenge` (public) → `{ challenge: { days: 30, ranking: [{ rank, organisation_id, name, completed, validated }] } }` : les 5 zones avec le plus de dépôts collectés et vérifiés sur 30 jours glissants. Aucune donnée personnelle.

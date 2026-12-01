@@ -844,5 +844,23 @@
       "pay": "Payer {{amount}}",
       "paid": "Lot payé : {{amount}}."
     }
+  },
+  "impact": {
+    "title": "Mon impact citoyen",
+    "points_one": "{{count}} point",
+    "points_other": "{{count}} points",
+    "counters": "{{validated}} signalement(s) validé(s), {{completed}} dépôt(s) collecté(s) et vérifié(s)",
+    "rules": "Les points arrivent après la modération : {{validated}} points quand votre signalement est validé, {{completed}} de plus quand le dépôt est collecté et vérifié. Envoyer seul ne rapporte rien.",
+    "earned": "Badge obtenu",
+    "progress": "{{current}} sur {{target}}",
+    "next": "Prochain badge : {{label}}",
+    "hint": "Ce signalement vous rapportera des points s'il est validé par la modération.",
+    "challenge": {
+      "title": "Défi des quartiers",
+      "body": "Les zones où le plus de dépôts ont été collectés et vérifiés ces 30 derniers jours.",
+      "empty": "Aucun dépôt collecté ces 30 derniers jours.",
+      "completed_one": "{{count}} dépôt",
+      "completed_other": "{{count}} dépôts"
+    }
   }
 }

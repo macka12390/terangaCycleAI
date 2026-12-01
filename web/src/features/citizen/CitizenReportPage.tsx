@@ -11,6 +11,7 @@ import {
   Send,
   Sparkles,
   Tag,
+  Trophy,
   X,
 } from 'lucide-react'
 import { useEffect, useState, type ReactNode } from 'react'
@@ -186,6 +187,11 @@ function Success({ created, onNew }: { created: CreatedReport; onNew: () => void
           </p>
           <p className="mt-1 text-sm text-brand-900">{created.report.status_label}</p>
         </div>
+
+        <p className="mb-4 flex items-start gap-2 rounded-xl bg-warning-bg p-3 text-left text-sm text-warning-ink">
+          <Trophy aria-hidden="true" className="mt-0.5 size-4 shrink-0" />
+          {t('impact.hint')}
+        </p>
 
         {ai && (
           <div className="mb-6 flex flex-col gap-2 rounded-xl border border-line p-4 text-left">

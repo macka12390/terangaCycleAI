@@ -1,7 +1,8 @@
-"""Logo TerangaCycle AI (proposition A, « repère + boucle ») : génère les fichiers SVG.
+"""Logo TerangaCycle AI (« repère + boucle », version émeraude) : génère les fichiers SVG.
 
 Un repère de carte (je signale ici) dont la tête porte une boucle de recyclage (la matière
-repart dans le cycle). Couleurs : jetons de web/src/theme/theme.css.
+repart dans le cycle). Version émeraude (1er décembre 2026) : couleurs du deck du pitch
+(émeraude, bleu nuit, orange, blanc cassé) et flèches épaissies pour rester lisibles en petit.
 
     python docs/brand/make_logo.py
 
@@ -15,7 +16,10 @@ import math
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent
-DARK, GREEN, ACCENT, MINT = "#0B3D2E", "#187A50", "#F2B705", "#EAF3EC"
+# Fond émeraude, repère bleu nuit, disque blanc cassé, flèches orange et bleu nuit.
+DARK, GREEN, ACCENT, MINT = "#12A26E", "#0B1D33", "#FF8A2B", "#F7F3EA"
+# Disque et flèches : plus grands et plus épais que la première version (104, 66, 22).
+DISC_R, ARROW_R, ARROW_W = 112, 64, 32
 
 
 def _pt(cx, cy, r, deg):
@@ -52,9 +56,9 @@ def mark() -> str:
     """Le repère et sa boucle, dans un repère 512 × 512."""
     return (
         f'<path d="{_pin_path(256, 214, 150, 468)}" fill="{GREEN}"/>'
-        f'<circle cx="256" cy="214" r="104" fill="{MINT}"/>'
-        + _arc_arrow(256, 214, 66, 200, 330, 22, ACCENT)
-        + _arc_arrow(256, 214, 66, 20, 150, 22, GREEN)
+        f'<circle cx="256" cy="214" r="{DISC_R}" fill="{MINT}"/>'
+        + _arc_arrow(256, 214, ARROW_R, 200, 330, ARROW_W, ACCENT)
+        + _arc_arrow(256, 214, ARROW_R, 20, 150, ARROW_W, GREEN)
     )
 
 
@@ -118,11 +122,11 @@ def render_png(path: Path, size: int, variant: str) -> None:
         x, y = _pt(cx, cy, r, start + (end - start) * i / 240)
         points.append(p(x, y))
     draw.polygon(points, fill=hex_rgb(GREEN))
-    rr = 104 * shrink * k
+    rr = DISC_R * shrink * k
     ccx, ccy = p(cx, cy)
     draw.ellipse((ccx - rr, ccy - rr, ccx + rr, ccy + rr), fill=hex_rgb(MINT))
 
-    def arc_arrow(start, end, color, radius=66, width=22):
+    def arc_arrow(start, end, color, radius=ARROW_R, width=ARROW_W):
         head_len = width * 1.9
         end_arc = end - math.degrees(head_len * 0.55 / radius)
         half = width / 2 * shrink * k

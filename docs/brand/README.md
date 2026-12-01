@@ -14,14 +14,16 @@ Dans l'application : composant `web/src/ui/Logo.tsx` ; icônes `web/public/icon-
 
 ## Couleurs
 
+Version émeraude (1er décembre 2026), alignée sur le deck du pitch ; flèches épaissies pour rester lisibles en petit.
+
 | Nom | Code | Rôle |
 |---|---|---|
-| Vert profond | `#0B3D2E` | fond |
-| Vert | `#187A50` | repère, flèche verte |
-| Jaune | `#F2B705` | flèche jaune, « AI » |
-| Menthe | `#EAF3EC` | disque central |
+| Émeraude | `#12A26E` | fond |
+| Bleu nuit | `#0B1D33` | repère, flèche sombre |
+| Orange | `#FF8A2B` | flèche orange, « AI » |
+| Blanc cassé | `#F7F3EA` | disque central |
 
-Nom écrit à côté du logo : **TerangaCycle** en gras, suivi de **AI** dans une pastille jaune.
+Nom écrit à côté du logo : **TerangaCycle** en gras, suivi de **AI** dans une pastille orange.
 
 ## Régénérer
 

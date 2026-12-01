@@ -42,6 +42,7 @@ const COLORS: Record<Category, string> = {
   paper: 'var(--color-waste-paper)',
   glass: 'var(--color-waste-glass)',
   organic: 'var(--color-waste-organic)',
+  electronic: 'var(--color-waste-electronic)',
 }
 
 const kg = (value: number) => `${value.toLocaleString('fr-FR', { maximumFractionDigits: 1 })} kg`

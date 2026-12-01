@@ -1,7 +1,7 @@
 // Types du contrat d'API du backend Flask (docs/api-contract.md, branche feature/backend).
 // Ce contrat fait foi : toute évolution se décide à deux, dans ce fichier d'abord.
 
-export const CATEGORIES = ['plastic', 'metal', 'paper', 'glass', 'organic'] as const
+export const CATEGORIES = ['plastic', 'metal', 'paper', 'glass', 'organic', 'electronic'] as const
 export type Category = (typeof CATEGORIES)[number]
 
 export type Role = 'citizen' | 'collector' | 'admin' | 'superadmin' | 'recycler'

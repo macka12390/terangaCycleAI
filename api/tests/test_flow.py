@@ -51,7 +51,7 @@ def test_full_loop_counts_kilos_only_after_verification(api):
     stats = api.stats()
     assert stats["verified_kg"] == 23.5
     kg = {row["category"]: row["kg"] for row in stats["kg_by_category"]}
-    assert kg == {"plastic": 23.5, "metal": 0, "paper": 0, "glass": 0, "organic": 0}
+    assert kg == {"plastic": 23.5, "metal": 0, "paper": 0, "glass": 0, "organic": 0, "electronic": 0}
     assert stats["collections"] == {"completed": 1, "verified": 1}
     assert stats["reports"]["validated"] == 1
     assert sum(day["verified_kg"] for day in stats["collections_timeline"]) == 23.5

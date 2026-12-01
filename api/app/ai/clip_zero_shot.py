@@ -88,7 +88,10 @@ class ClipZeroShotClassifier:
         self._lock = threading.Lock()
         self._model = CLIPModel.from_pretrained(model_dir, local_files_only=True).eval()
         self._processor = CLIPProcessor.from_pretrained(model_dir, local_files_only=True)
-        self._categories = list(CATEGORIES)
+        # Seules les catégories décrites dans PROMPTS sont proposées par l'IA. Les déchets
+        # électroniques n'en font pas partie : jamais évalués (aucune photo de test), ils
+        # sont choisis par le citoyen ou le modérateur, pas suggérés par le modèle.
+        self._categories = [category for category in CATEGORIES if category in PROMPTS]
         self._text_features = self._encode_prompts()
 
     def _encode_prompts(self):

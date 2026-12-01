@@ -75,7 +75,7 @@ Authorization: Bearer <token>
 ### Dates, catégories, photos
 
 - Dates en ISO 8601 UTC : `"2026-11-26T12:00:00Z"`.
-- Catégories de déchet (`category`) : `plastic`, `metal`, `paper`, `glass`, `organic`.
+- Catégories de déchet (`category`) : `plastic`, `metal`, `paper`, `glass`, `organic`, `electronic` (déchets électroniques, DEEE : orientés vers une filière spécialisée ; jamais proposés par l'IA, choisis par le citoyen ou le modérateur).
   Libellés : Plastique, Métal, Papier et carton, Verre, Déchets organiques.
 - Photos : URL relatives (`"/api/uploads/reports/3f2a….jpg"`). Le serveur ré-encode chaque photo en JPEG (max 1600 px) et **supprime toutes les métadonnées EXIF** (dont le GPS de l'appareil).
 - Envoi des photos en `multipart/form-data`, champ `photo`.

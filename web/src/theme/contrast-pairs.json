@@ -31,6 +31,8 @@
   {"name": "waste-organic/mint (non-text)", "fg": "--color-waste-organic", "bg": "--color-mint", "kind": "non-text"},
   {"name": "waste-paper/surface (non-text)", "fg": "--color-waste-paper", "bg": "--color-surface", "kind": "non-text"},
   {"name": "waste-paper/mint (non-text)", "fg": "--color-waste-paper", "bg": "--color-mint", "kind": "non-text"},
+  {"name": "waste-electronic/surface (non-text)", "fg": "--color-waste-electronic", "bg": "--color-surface", "kind": "non-text"},
+  {"name": "waste-electronic/mint (non-text)", "fg": "--color-waste-electronic", "bg": "--color-mint", "kind": "non-text"},
   {"name": "white/brand-950", "fg": "#FFFFFF", "bg": "--color-brand-950", "kind": "text"},
   {"name": "mint/brand-950", "fg": "--color-mint", "bg": "--color-brand-950", "kind": "text"},
   {"name": "white/brand-700", "fg": "#FFFFFF", "bg": "--color-brand-700", "kind": "text"},

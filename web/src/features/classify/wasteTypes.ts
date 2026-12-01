@@ -1,5 +1,5 @@
-// Les 5 catégories de déchet du MVP (contrat d'API) : plastique, métal, papier et carton,
-// verre, organique. Libellés par i18n (`waste.<code>`), couleurs par jetons
+// Les 6 catégories de déchet (contrat d'API) : plastique, métal, papier et carton, verre,
+// organique et électronique (DEEE, orientés vers une filière spécialisée). Libellés par i18n (`waste.<code>`), couleurs par jetons
 // `--color-waste-<code>` (theme.css).
 import { CATEGORIES, type Category } from '../../api/types.ts'
 

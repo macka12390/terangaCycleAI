@@ -17,6 +17,7 @@ def test_health_and_config(client):
         "paper",
         "glass",
         "organic",
+        "electronic",
     ]
     assert config["ai"]["threshold"] == 0.6
 

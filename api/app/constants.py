@@ -6,6 +6,9 @@ CATEGORIES: dict[str, str] = {
     "paper": "Papier et carton",
     "glass": "Verre",
     "organic": "Déchets organiques",
+    # Déchets d'équipements électriques et électroniques (DEEE) : jamais le circuit
+    # ordinaire, ils sont orientés vers une filière spécialisée.
+    "electronic": "Déchets électroniques",
 }
 
 ROLES: dict[str, str] = {

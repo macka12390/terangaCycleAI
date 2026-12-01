@@ -5,7 +5,7 @@ import { ROLE_ORDER } from '../admin/accounts.ts'
 import { HOME } from '../session/login.ts'
 import { formatFcfa, formatKg, isOpen, sellable, telLink, weightProblem } from './lots.ts'
 
-const STOCK = { plastic: 23.5, metal: 0, paper: 25, glass: 0, organic: 0 }
+const STOCK = { plastic: 23.5, metal: 0, paper: 25, glass: 0, organic: 0, electronic: 0 }
 
 describe('mise en vente', () => {
   it('ne propose que les matières en stock vérifié', () => {

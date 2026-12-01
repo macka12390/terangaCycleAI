@@ -71,7 +71,8 @@ def test_old_database_gets_the_voice_column(app):
     with app.app_context():
         db.session.execute(text("ALTER TABLE reports DROP COLUMN voice_path"))
         db.session.commit()
-        assert upgrade_schema() == ["reports.voice_path"]
+        # reports est reconstruite d'après le modèle (colonne remise, contraintes à jour).
+        assert upgrade_schema() == ["reports (reconstruite)"]
         assert upgrade_schema() == []  # idempotent
         columns = [row[1] for row in db.session.execute(text("PRAGMA table_info(reports)"))]
         assert "voice_path" in columns

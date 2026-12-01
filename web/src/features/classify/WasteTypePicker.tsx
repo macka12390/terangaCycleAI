@@ -1,9 +1,9 @@
 import { useId, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 
-import { Newspaper } from 'lucide-react'
+import { Cpu, Newspaper } from 'lucide-react'
 
-import { BottleIcon, CanIcon, CheckIcon, JarIcon, LeafIcon } from '../../ui/icons.tsx'
+import { AlertIcon, BottleIcon, CanIcon, CheckIcon, JarIcon, LeafIcon } from '../../ui/icons.tsx'
 import { WASTE_TYPES, toggleWasteType, type WasteType } from './wasteTypes.ts'
 
 // Composant unique des Types de déchet (story 1.13) : pictogramme, libellé et couleur de
@@ -16,6 +16,7 @@ const ICONS: Record<WasteType, (props: { className?: string }) => ReactNode> = {
   glass: JarIcon,
   organic: LeafIcon,
   paper: ({ className }) => <Newspaper aria-hidden="true" className={className} />,
+  electronic: ({ className }) => <Cpu aria-hidden="true" className={className} />,
 }
 
 /** Couleur du jeton de chaque type (classes Tailwind écrites en entier pour la génération). */
@@ -25,6 +26,7 @@ const COLOR: Record<WasteType, string> = {
   glass: 'text-waste-glass',
   organic: 'text-waste-organic',
   paper: 'text-waste-paper',
+  electronic: 'text-waste-electronic',
 }
 
 /** Pastille d'un Type de déchet : pictogramme coloré et libellé en Encre. */
@@ -63,16 +65,26 @@ export function WasteTypePicker({
               type="button"
               aria-pressed={selected}
               onClick={() => onChange(toggleWasteType(value, type))}
-              className={`flex min-h-12 items-center justify-between gap-2 rounded-xl border-2 px-3 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-900 ${
+              className={`relative flex min-h-12 items-center gap-2 rounded-xl border-2 px-3 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-900 ${
                 selected ? 'border-brand-600 bg-mint' : 'border-line bg-surface'
               }`}
             >
               <WasteTypeBadge type={type} />
-              {selected && <CheckIcon className="size-6 shrink-0 text-brand-600" />}
+              {selected && (
+                <span className="absolute -top-2 -right-2 grid size-6 place-items-center rounded-full bg-brand-600 text-white">
+                  <CheckIcon className="size-4" />
+                </span>
+              )}
             </button>
           )
         })}
       </div>
+      {value === 'electronic' && (
+        <p role="note" className="flex items-start gap-2 rounded-xl bg-warning-bg p-3 text-warning-ink">
+          <AlertIcon className="mt-0.5 size-5 shrink-0" />
+          {t('details.wasteType.electronicHint')}
+        </p>
+      )}
     </fieldset>
   )
 }

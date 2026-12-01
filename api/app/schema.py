@@ -27,9 +27,10 @@ ADDED_COLUMNS: dict[str, dict[str, str]] = {
     },
 }
 
-# Tables reconstruites si leur structure diffère du modèle (colonne manquante ou
-# NOT NULL devenu facultatif). users : comptes réels par téléphone (étape OTP).
-REBUILT_TABLES = ("users",)
+# Tables reconstruites si leur structure diffère du modèle (colonne manquante, NOT NULL
+# devenu facultatif ou contrainte modifiée). users : comptes réels par téléphone (étape
+# OTP) ; reports, lots, tariffs : catégorie « déchets électroniques » ajoutée à la liste.
+REBUILT_TABLES = ("users", "reports", "lots", "tariffs")
 
 
 def _columns(connection: Connection, table: str) -> dict[str, bool]:

@@ -29,6 +29,7 @@
   --color-waste-glass: #0F7C6B;
   --color-waste-organic: #5B7A1E;
   --color-waste-paper: #6D4C9F;
+  --color-waste-electronic: #47556B;
 
   /* Profondeur et mouvement (refonte visuelle du MVP). */
   --shadow-card: 0 1px 2px rgb(11 61 46 / 0.06), 0 12px 32px -16px rgb(11 61 46 / 0.22);

@@ -188,7 +188,8 @@
       "large": "Grand"
     },
     "wasteType": {
-      "label": "Type de déchet"
+      "label": "Type de déchet",
+      "electronicHint": "Ne manipulez pas ces déchets : piles et batteries peuvent être dangereuses. Ils seront orientés vers une filière spécialisée."
     },
     "describe": {
       "label": "Description",
@@ -216,7 +217,8 @@
     "metal": "Métal",
     "paper": "Papier et carton",
     "glass": "Verre",
-    "organic": "Organique"
+    "organic": "Organique",
+    "electronic": "Électronique"
   },
   "confirmation": {
     "title": "Merci ! Votre signalement est bien arrivé.",
